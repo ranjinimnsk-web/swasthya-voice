@@ -44,6 +44,10 @@ Indian-language voices (especially Odia), so use a key for real audio.
 Voice > Recordings: Record, Download, then upload the files to `public/audio/` and rebuild.
 Lines without a recording use the computer voice.
 
+## Voice without a key
+Order: recording, Sarvam (if a key is set), device voice, then the built-in eSpeak NG voice inside Docker.
+The built-in voice is robotic, has no regional accent and needs native listeners to check it.
+
 ## Status
 | Feature | State |
 |---|---|
