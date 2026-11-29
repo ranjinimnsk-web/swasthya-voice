@@ -1,0 +1,23 @@
+:root{--teal:#0b6e75;--blue:#e3f1fb;--green:#e4f6ea;--ink:#102a33;--red:#b3261e}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;font:20px/1.5 system-ui,'Noto Sans',sans-serif;color:var(--ink);background:linear-gradient(var(--blue),var(--green)) fixed;padding-bottom:110px}
+header{background:var(--teal);color:#fff;padding:10px 16px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+h1{font-size:24px;margin:0}h1 small{display:block;font-size:14px;font-weight:400}h2{margin:8px 0}
+main{max-width:720px;margin:auto;padding:16px}
+.card{background:#fff;border-radius:18px;padding:16px;margin-bottom:14px;box-shadow:0 2px 8px #0002}
+button,.btn{font:inherit;font-weight:700;min-height:56px;padding:10px 18px;margin:4px;border:0;border-radius:14px;background:var(--teal);color:#fff;cursor:pointer;text-decoration:none;display:inline-block}
+button.alt{background:#fff;color:var(--teal);border:3px solid var(--teal)}button.red,.btn.red{background:var(--red)}
+button:focus-visible,input:focus-visible,select:focus-visible,.btn:focus-visible{outline:4px solid #f4a100;outline-offset:2px}
+input,select{font:inherit;width:100%;padding:12px;border:2px solid #6a8b93;border-radius:10px;margin:4px 0 10px;background:#fff;color:var(--ink)}
+input[type=checkbox]{width:28px;height:28px;vertical-align:middle}
+#mic{display:block;width:170px;height:170px;border-radius:50%;margin:14px auto;font-size:72px}
+#mic.on{background:var(--red);animation:pulse 1.2s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 24px #b3261e33}}
+@media(prefers-reduced-motion:reduce){#mic.on{animation:none}}
+.center{text-align:center}.muted{color:#47666f;font-size:16px}
+.me{background:var(--blue)}.bot{background:var(--green)}.me,.bot{border-radius:14px;padding:10px 14px;margin:6px 0}
+#alert{background:#fff2c2;border-bottom:4px solid #d89b00;padding:12px 16px;font-weight:700}
+nav{position:fixed;bottom:0;left:0;right:0;background:#fff;display:flex;overflow-x:auto;box-shadow:0 -2px 8px #0002}
+nav button{flex:1 0 auto;background:none;color:var(--teal);font-size:14px;margin:0;border-radius:0;padding:8px}
+nav button b{display:block;font-size:28px}nav button.sel{background:var(--green)}
+img.rx{max-width:100%;border-radius:12px}

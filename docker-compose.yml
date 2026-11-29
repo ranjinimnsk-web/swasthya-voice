@@ -1,0 +1,9 @@
+services:
+  app:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      # Both optional: the app starts without any key.
+      SARVAM_API_KEY: ${SARVAM_API_KEY:-}
+      SARVAM_SPEAKER: ${SARVAM_SPEAKER:-priya}
