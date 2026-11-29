@@ -34,6 +34,16 @@ Indian-language voices (especially Odia), so use a key for real audio.
 - Say "repeat" in your language (for example மறுபடி) to hear the last reply again.
 - Voice > **My dialect**: edit or record greeting, repeat and reminder lines. Built-in dialect lines are unverified drafts.
 
+## Offline and health words
+- Offline (after opening once online): app loads from cache; large Home buttons replace the mic; data and conversation stay on the device.
+- Offline speech needs saved cloud audio (Voice > Save voice for offline), a recording, or an installed device voice; otherwise a beep and on-screen text.
+- Say a BP or sugar reading with numbers to record it. Readings and symptoms are never interpreted.
+- Kongu has draft wording for most spoken replies (unverified; same computer voice).
+
+## Dialect recordings for everyone
+Voice > Recordings: Record, Download, then upload the files to `public/audio/` and rebuild.
+Lines without a recording use the computer voice.
+
 ## Status
 | Feature | State |
 |---|---|

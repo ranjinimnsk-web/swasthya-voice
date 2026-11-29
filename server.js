@@ -12,7 +12,8 @@ const KEY = /^your_/.test(process.env.SARVAM_API_KEY || '') ? '' : process.env.S
 const SPEAKER = process.env.SARVAM_SPEAKER || 'priya';
 const PUB = path.join(__dirname, 'public');
 const LANGS = ['ta-IN', 'te-IN', 'ml-IN', 'hi-IN', 'od-IN'];
-const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json' };
+const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json',
+  '.webm': 'audio/webm', '.mp3': 'audio/mpeg', '.m4a': 'audio/mp4' };
 
 const send = (res, code, body) => { res.writeHead(code, { 'Content-Type': 'application/json' }); res.end(JSON.stringify(body)); };
 const read = (req, max) => new Promise((ok, no) => {
